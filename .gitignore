@@ -1,0 +1,5 @@
+#Virtual env
+rag_env/
+
+#Environemnt Var
+.env
